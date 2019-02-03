@@ -241,5 +241,5 @@ It is already mentioned in the documentation that the architectural style of the
 |Api Overview|Jonada Ferracaku|2 hours| 
 |Main Concept|Jonada Ferracaku|1 hour| 
 |UML Diagram|Jonada Ferracaku|1 hour| 
-|API Client Description|Parsa Sharmilla|| 
-|Similar Api Studies|Parsa Sharmilla|| 
+|API Client Description|Parsa Sharmila|1 hour| 
+|Similar Api Studies|Parsa Sharmila|2 hours| 
