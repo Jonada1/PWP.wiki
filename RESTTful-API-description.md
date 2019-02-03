@@ -147,7 +147,7 @@ The personal information of the user can be edited at any point and the user can
 The user inputs tests as a list of tuples and the API executes analytic functions in order to transform the data into a simplified form.
 
 
-
+![Concept Diagram](https://raw.githubusercontent.com/Jonada1/PWP/master/Untitled%20Diagram.png)
 
 ## API uses
 ---
