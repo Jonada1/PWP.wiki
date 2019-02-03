@@ -91,7 +91,9 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Limping Data of Patients API is a web API that serves the purpose of storing medical records for limping patients. The user inputs raw data in a specific format, then the API analyses it and shows the end results which are stored systematically and can be compared to each other. The results are shown and organized in diagrams for specific details or shown in a bar for simplified comparison to the threshold.   
+Client using this service may implement applications similar to Google Fit.
+
 
 ## Main concepts and relations
 ---
@@ -139,7 +141,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: The API allows users to register. The user profile contains basic information such as: name, surname, age and gender. The profile will be populated with diagrams displaying tests that the user has taken and for each of these, a numerical value which can be compared to a predefined threshold associated with a description that shows the severity. 
+After storing different data, the user can check his progress by comparing previous results through the API in order to find out if there is been an improvement. The comparison will show in details how the results differ by displaying limping specific data in the form of the graphs. The progress can be filtered by specific timelines or by comparing specific selected tests to each other. The user can check through the API if there is a need to go to the doctor.
+The personal information of the user can be edited at any point and the user can also edit or delete previous tests in case of inaccuracies.
+The user inputs tests as a list of tuples and the API executes analytic functions in order to transform the data into a simplified form.
+
 
 
 
@@ -180,7 +186,8 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The client wants to register a user profile or update it. Considering the endpoint is /register. For HTTP header GET and POST the endpoint is /register. In case of GET, the endpoint returns list of patient profiles and using POST the a new profile can be added. So, GET register/1 will return details for patient profile number 1, PUT /register/1 will update the patient profile number 1 and DELETE register/1 will delete the patient profile number 1. Individual patients can also register and update their profile using POST, PUT and DELETE. The data that will be exchanged can be patientid, name, surname, age, gender, testname, value, updateDateTime etc.
+The client wants to compare the test values of a particular patient based on dates. Considering the endpoint convention is /patient. So in such case, for patient 1, a query string with appropiate values can be used. For example, http://limpingdata.com/patient?patientid=1&testid=1
 
 
 
@@ -223,7 +230,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The Care Connect FHIR API (https://nhsconnect.github.io/CareConnectAPI/index.html) provides a RESTful interface that supports the delivery of healthcare services. The API returns information of patients like medications, allergies etc and also provides information of location and medical organization from which the data has been fetched. In one word, this API support delivery of health care by fetching information and data accross different medical care settings through nationally defined INTEROPen FHIR® resources. This is a UK based health care support solution.
+It is already mentioned in the documentation that the architectural style of the API is REST as it is inoperable by clients, supported request format is URI Query String because the search string for all types of records refer to URL element using GET method and supported response format is JSON, XML because the "Accept" header mentioned for the response is either application/json+fhir or application/xml+fhir and is not hypermedia driven becasue the API does not provide hyperlinks of expressing the resources of the API to submit request and get response. One of the example of client using this API is www.interopen.org
 
 
 
