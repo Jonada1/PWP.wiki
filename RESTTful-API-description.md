@@ -238,8 +238,8 @@ It is already mentioned in the documentation that the architectural style of the
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Api Overview|Jonada Ferracaku|2 hours| 
+|Main Concept|Jonada Ferracaku|1 hour| 
+|UML Diagram|Jonada Ferracaku|1 hour| 
+|API Client Description|Parsa Sharmilla|| 
+|Similar Api Studies|Parsa Sharmilla|| 
