@@ -243,3 +243,4 @@ It is already mentioned in the documentation that the architectural style of the
 |UML Diagram|Jonada Ferracaku|1 hour| 
 |API Uses|Parsa Sharmila|1 hour| 
 |Similar Api Studies|Parsa Sharmila|2 hours| 
+|Mobile app implementation|Ciprian Florea|3 hours| 
