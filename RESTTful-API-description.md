@@ -186,8 +186,7 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: Two clients that can use the web API are an android application which will be used to measure the data of limping and one application which gets the graphs of the test and visualizes them (frontend). The client wants to register a user profile or update it. Considering the endpoint is /register. For HTTP header GET and POST the endpoint is /register. In case of GET, the endpoint returns list of patient profiles and using POST the a new profile can be added. So, GET register/1 will return details for patient profile number 1, PUT /register/1 will update the patient profile number 1 and DELETE register/1 will delete the patient profile number 1. Individual patients can also register and update their profile using POST, PUT and DELETE. The data that will be exchanged can be patientid, name, surname, age, gender, testname, value, updateDateTime etc.
-The client wants to compare the test values of a particular patient based on dates. Considering the endpoint convention is /patient. So in such case, for patient 1, a query string with appropiate values can be used. For example, http://limpingdata.com/patient?patientid=1&testid=1&updateDateTime=20190101T1500
+:pencil2: Two example clients that can use the web API are an android application which keeps track of limping data of the user and an web application which is maintained by a health organization to keep the limping data of the patients and analyse them. As the web API records users data so it can be used both personally or by any health organization to update, input, fetch or delete the limping information and user can also check the analysis of data and understand the current limping status compared to previous data. The API will store the data and the analysis will be fetched from the storage (DB). 
 
 
 
