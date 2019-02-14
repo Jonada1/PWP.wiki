@@ -115,32 +115,32 @@ AppUser
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|||||| 
-|UserName|||||| 
-|Email|||||| 
-|PhoneNumber|||||| 
+|Id|integer||||| 
+|UserName|string(256)||||| 
+|Email|string(256)||||| 
+|PhoneNumber|string(256)||||| 
 
 LimpingTest
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|||||| 
-|Date|||||| 
-|TestData|||||| 
-|AppUserId|||||| 
-|TestAnalysisId|||||| 
+|Id|integer||||| 
+|Date|datetime||||| 
+|TestData|string||||| 
+|AppUserId|string||||| 
+|TestAnalysisId|integer||||| 
 
 TestAnalysis
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|||||| 
-|EndValue|||||| 
-|Description|||||| 
-|LimpingSeverity|||||| 
-|LimpingTestId||||||
+|Id|integer||||| 
+|EndValue|integer||||| 
+|Description|string||||| 
+|LimpingSeverity|string||||| 
+|LimpingTestId|integer|||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
