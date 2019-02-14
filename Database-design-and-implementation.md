@@ -106,14 +106,41 @@ You can get a maximum of 3 points after completing this section.
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: 
+
+A database that has three models: AppUser, LimpingTest, TestAnalysis. The AppUser model represents the user/patient who undergoes a limping test. It holds primary information about the patient. The LimpingTest model represents the limping test carried out by the patient. It holds data regarding the test such as date time, test data. The TestAnalysis model represents the generated analysis of the limping test of the user. It holds data regarding the end results of the test such as limping severity.
+
+AppUser
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Id|||||| 
+|UserName|||||| 
+|Email|||||| 
+|PhoneNumber|||||| 
+
+LimpingTest
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Id|||||| 
+|Date|||||| 
+|TestData|||||| 
+|AppUserId|||||| 
+|TestAnalysisId|||||| 
+
+TestAnalysis
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Id|||||| 
+|EndValue|||||| 
+|Description|||||| 
+|LimpingSeverity|||||| 
+|LimpingTestId||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
