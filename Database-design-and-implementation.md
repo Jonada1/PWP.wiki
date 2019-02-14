@@ -282,8 +282,8 @@ In this section you can get a maximum of 2.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Database design|Ciprian Florea|2 hours| 
+|Client mobile app dev|Ciprian Florea|1 hour| 
 |||| 
 |||| 
 |||| 
