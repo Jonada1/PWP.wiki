@@ -110,7 +110,7 @@ You can get a maximum of 3 points after completing this section.
 
 A database that has three models: AppUser, LimpingTest, TestAnalysis. The AppUser model represents the user/patient who undergoes a limping test. It holds primary information about the patient. The LimpingTest model represents the limping test carried out by the patient. It holds data regarding the test such as date time, test data. The TestAnalysis model represents the generated analysis of the limping test of the user. It holds data regarding the end results of the test such as limping severity.
 
-AppUser
+**AppUser**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -120,7 +120,7 @@ AppUser
 |Email|string|Sequence of Unicode characters|Email of app user who undergoes a limping test||| 
 |PhoneNumber|string|Sequence of Unicode characters|Phone number of app user who undergoes a limping test||| 
 
-LimpingTest
+**LimpingTest**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -131,7 +131,7 @@ LimpingTest
 |AppUserId|string|Sequence of Unicode characters|Id of app user who carried out limping test|Not nullable|Foreign key AppUser.Id| 
 |TestAnalysisId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis of limping test|Not nullable|Foreign key LimpingTest.Id| 
 
-TestAnalysis
+**TestAnalysis**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
