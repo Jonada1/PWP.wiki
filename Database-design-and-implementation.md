@@ -116,9 +116,9 @@ AppUser
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |Id|integer||||| 
-|UserName|string(256)||||| 
-|Email|string(256)||||| 
-|PhoneNumber|string(256)||||| 
+|UserName|string||||| 
+|Email|string||||| 
+|PhoneNumber|string||||| 
 
 LimpingTest
 
