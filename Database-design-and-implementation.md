@@ -115,32 +115,32 @@ AppUser
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer||||| 
-|UserName|string||||| 
-|Email|string||||| 
-|PhoneNumber|string||||| 
+|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|||| 
+|UserName|string|Sequence of Unicode characters|||| 
+|Email|string|Sequence of Unicode characters|||| 
+|PhoneNumber|string|Sequence of Unicode characters|||| 
 
 LimpingTest
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer||||| 
-|Date|datetime||||| 
-|TestData|string||||| 
-|AppUserId|string||||| 
-|TestAnalysisId|integer||||| 
+|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|||| 
+|Date|datetime|Dates and times with values ranging from 00:00:00 (midnight), January 1, 0001 Anno Domini (Common Era) through 11:59:59 P.M., December 31, 9999 A.D. (C.E.) in the Gregorian calendar|||| 
+|TestData|string|Sequence of Unicode characters|||| 
+|AppUserId|string|Sequence of Unicode characters|||| 
+|TestAnalysisId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|||| 
 
 TestAnalysis
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer||||| 
-|EndValue|integer||||| 
-|Description|string||||| 
-|LimpingSeverity|string||||| 
-|LimpingTestId|integer|||||
+|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|||| 
+|EndValue|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|||| 
+|Description|string|Sequence of Unicode characters|||| 
+|LimpingSeverity|string|Sequence of Unicode characters|||| 
+|LimpingTestId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
