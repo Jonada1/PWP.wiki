@@ -115,8 +115,8 @@ AppUser
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of app user who undergoes a limping test||| 
-|UserName|string|Sequence of Unicode characters|Username of app user who undergoes a limping test||| 
+|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of app user who undergoes a limping test||Primary key| 
+|UserName|string|Sequence of Unicode characters|Username of app user who undergoes a limping test|Not nullable, unique|| 
 |Email|string|Sequence of Unicode characters|Email of app user who undergoes a limping test||| 
 |PhoneNumber|string|Sequence of Unicode characters|Phone number of app user who undergoes a limping test||| 
 
@@ -125,22 +125,22 @@ LimpingTest
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test||| 
-|Date|datetime|Dates and times with values ranging from 00:00:00 (midnight), January 1, 0001 Anno Domini (Common Era) through 11:59:59 P.M., December 31, 9999 A.D. (C.E.) in the Gregorian calendar|Date and time when limping test was conducted||| 
-|TestData|string|Sequence of Unicode characters|Test data of limping test, setup data||| 
-|AppUserId|string|Sequence of Unicode characters|Id of app user who carried out limping test||| 
-|TestAnalysisId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis of limping test||| 
+|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test||Primary key| 
+|Date|datetime|Dates and times with values ranging from 00:00:00 (midnight), January 1, 0001 Anno Domini (Common Era) through 11:59:59 P.M., December 31, 9999 A.D. (C.E.) in the Gregorian calendar|Date and time when limping test was conducted|Not nullable|| 
+|TestData|string|Sequence of Unicode characters|Test data of limping test, setup data|Not nullable|| 
+|AppUserId|string|Sequence of Unicode characters|Id of app user who carried out limping test|Not nullable|Foreign key AppUser.Id| 
+|TestAnalysisId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis of limping test|Not nullable|Foreign key LimpingTest.Id| 
 
 TestAnalysis
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis||| 
-|EndValue|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Generated end values of limping test, collected data/accelerations of limping test||| 
+|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis||Primary key| 
+|EndValue|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Generated end values of limping test, collected data/accelerations of limping test|Not nullable|| 
 |Description|string|Sequence of Unicode characters|Description of test analysis, anything test related||| 
-|LimpingSeverity|string|Sequence of Unicode characters|Limping severity of limping test after analysis||| 
-|LimpingTestId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test associated to test analysis|||
+|LimpingSeverity|string|Sequence of Unicode characters|Limping severity of limping test after analysis|Not nullable|| 
+|LimpingTestId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test associated to test analysis|Not nullable|Foreign key LimpingTest.Id|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
