@@ -139,7 +139,7 @@ A database that has three models: AppUser, LimpingTest, TestAnalysis. The AppUse
 |EndValue|double|Real numbers, Range -2,147,483,648 to 2,147,483,647|Generated end values of limping test, collected data/accelerations of limping test|Not nullable|| 
 |Description|string|Sequence of Unicode characters|Description of test analysis, anything test related||| 
 |LimpingSeverity|enum|Predefined permitted values|Limping severity of limping test after analysis|Not nullable|| 
-|LimpingTestId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test associated to test analysis|Not nullable|Foreign key LimpingTest.Id|
+|LimpingTestId|guid|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test associated to test analysis|Not nullable|Foreign key LimpingTest.Id|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
