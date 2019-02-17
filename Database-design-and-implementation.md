@@ -141,7 +141,8 @@ A database that has three models: AppUser, LimpingTest, TestAnalysis. The AppUse
 |LimpingSeverity|enum|Predefined permitted values|Limping severity of limping test after analysis|Not nullable|| 
 |LimpingTestId|guid|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test associated to test analysis|Not nullable|Foreign key LimpingTest.Id|
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: ![ER Diagram](https://github.com/Jonada1/PWP/blob/master/ER%20Diagram.png)
+
 
 ## Database implementation
 ---
@@ -283,6 +284,6 @@ In this section you can get a maximum of 2.5 points.
 |:------: |:----------:|:----------------:|
 |Database design|Ciprian Florea|2 hours| 
 |Client mobile app dev|Ciprian Florea|1 hour| 
-|||| 
+|Database design revise and ER diagram|Parsa Sharmila|2 hours| 
 |||| 
 |||| 
