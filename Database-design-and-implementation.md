@@ -285,5 +285,7 @@ In this section you can get a maximum of 2.5 points.
 |Database design|Ciprian Florea|2 hours| 
 |Client mobile app dev|Ciprian Florea|1 hour| 
 |Database design revise and ER diagram|Parsa Sharmila|2 hours| 
-|||| 
-|||| 
+|Setting up the project|Jonada Ferracaku|2 hours| 
+|Creating models|Jonada Ferracaku|2 hours|
+|Setting up the test environment|Jonada Ferracaku|2 hours|
+|Creating tests|Jonada Ferracaku|5 hours| 
