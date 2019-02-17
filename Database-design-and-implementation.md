@@ -125,21 +125,20 @@ A database that has three models: AppUser, LimpingTest, TestAnalysis. The AppUse
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test||Primary key| 
+|Id|guiid|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test||Primary key| 
 |Date|datetime|Dates and times with values ranging from 00:00:00 (midnight), January 1, 0001 Anno Domini (Common Era) through 11:59:59 P.M., December 31, 9999 A.D. (C.E.) in the Gregorian calendar|Date and time when limping test was conducted|Not nullable|| 
 |TestData|string|Sequence of Unicode characters|Test data of limping test, setup data|Not nullable|| 
 |AppUserId|string|Sequence of Unicode characters|Id of app user who carried out limping test|Not nullable|Foreign key AppUser.Id| 
-|TestAnalysisId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis of limping test|Not nullable|Foreign key LimpingTest.Id| 
 
 **TestAnalysis**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Id|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis||Primary key| 
-|EndValue|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Generated end values of limping test, collected data/accelerations of limping test|Not nullable|| 
+|Id|guiid|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of test analysis||Primary key| 
+|EndValue|double|Real numbers, Range -2,147,483,648 to 2,147,483,647|Generated end values of limping test, collected data/accelerations of limping test|Not nullable|| 
 |Description|string|Sequence of Unicode characters|Description of test analysis, anything test related||| 
-|LimpingSeverity|string|Sequence of Unicode characters|Limping severity of limping test after analysis|Not nullable|| 
+|LimpingSeverity|enum|Predefined permitted values|Limping severity of limping test after analysis|Not nullable|| 
 |LimpingTestId|integer|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test associated to test analysis|Not nullable|Foreign key LimpingTest.Id|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
