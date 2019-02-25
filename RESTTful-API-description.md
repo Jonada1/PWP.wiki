@@ -145,7 +145,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
  
 
 
-![Concept Diagram](https://raw.githubusercontent.com/Jonada1/PWP/master/Untitled%20Diagram.png)
+# ![](https://github.com/Jonada1/PWP/blob/master/concept-diagram.png?raw=true)
 
 ## API uses
 ---
