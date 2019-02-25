@@ -141,10 +141,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: The API allows users to have a profile containing basic information such as: name, surname, age and gender. The profile will be populated with diagrams displaying tests that the user has taken and for each of these, a numerical value which can be compared to a predefined threshold associated with a description that shows the severity. 
-The user can check through the API if there is a need to go to the doctor.
-The personal information of the user can be edited at any point and the user can also edit or delete previous tests in case of inaccuracies.
-The user inputs tests as a list of tuples and the API executes analytic functions in order to transform the data into a simplified form.
+:pencil2: The API permits user creation and allows users to have a profile. Each profile will have personal information of the users and limping tests diagrams with the definitive results. The user can create more than one limping test. After inputting test data as a specific format, the API will transform the data into a simplified form. Based on the results, the user can check through the API if there is a need to go to the doctor.
+ 
 
 
 ![Concept Diagram](https://raw.githubusercontent.com/Jonada1/PWP/master/Untitled%20Diagram.png)
