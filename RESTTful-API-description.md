@@ -91,8 +91,8 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: Limping Data of Patients API is a web API that serves the purpose of storing medical records for limping patients. The user inputs raw data in a specific format, then the API analyses it and shows the end results which are stored systematically and can be compared to each other. The results are shown and organized in diagrams for specific details or shown in a bar for simplified comparison to the threshold.   
-Client using this service may implement applications similar to Google Fit.
+:pencil2: Limping Data of Patients API is a web API that serves the purpose of storing medical records for limping patients.The API analyses raw data of limping patients which are in a specific format and shows the end results which are stored systematically. The results are shown and organized in diagrams for specific details or shown in a bar for simplified comparison to the threshold.   
+This API can be used to enrich functionalities in similar medical-related data from other resources. Medical companies can also use this application to store medical data about their patients.
 
 
 ## Main concepts and relations
@@ -141,8 +141,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: The API allows users to register. The user profile contains basic information such as: name, surname, age and gender. The profile will be populated with diagrams displaying tests that the user has taken and for each of these, a numerical value which can be compared to a predefined threshold associated with a description that shows the severity. 
-After storing different data, the user can check his progress by comparing previous results through the API in order to find out if there is been an improvement. The comparison will show in details how the results differ by displaying limping specific data in the form of the graphs. The progress can be filtered by specific timelines or by comparing specific selected tests to each other. The user can check through the API if there is a need to go to the doctor.
+:pencil2: The API allows users to have a profile containing basic information such as: name, surname, age and gender. The profile will be populated with diagrams displaying tests that the user has taken and for each of these, a numerical value which can be compared to a predefined threshold associated with a description that shows the severity. 
+The user can check through the API if there is a need to go to the doctor.
 The personal information of the user can be edited at any point and the user can also edit or delete previous tests in case of inaccuracies.
 The user inputs tests as a list of tuples and the API executes analytic functions in order to transform the data into a simplified form.
 
