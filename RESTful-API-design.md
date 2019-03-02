@@ -259,7 +259,6 @@ You can get a maximum of 13.5 points in this section:
 
 <bloquote>
 Explain briefly how your API meets REST principles. Focus specially in the four principles: <strong>Addressability, Uniform interface, Connectedness, Statlessness</strong>
-
 </bloquote>
 
 </details>
@@ -295,7 +294,19 @@ You can get a maximum of 8 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+The API is restful as we will use PUT and DELETE to update and delete values in the database. We will not have any seperate URLs like post/update or post/delete to update and delete data. 
+
+The API is made addressable as information like specific patient data, test of specific patient, different types of tests can be targeted and found uniquely by patientid, testid etc. 
+
+We will use uniform interfaces like mentioned above in section "Resources and relations" and "Uniform interface" which will make the API contents addressable by uniquely targetting resources.
+
+The API will be stateless as the URLs will contain seperate information requested by clients and has nothing to do with previous request sent by same client or different client to the server. All the requested URLs are sufficient enough to be served and not dependent on previous requests.
+
+The API document consists all possible link relations associated with patients and tests to guide the client about which link to be followed for desired method and action.
+
+The protocol semantics are descrbed by responses in the API document. Responses are documented with expected responses for corresponding request bodies.
+
 
 
 
