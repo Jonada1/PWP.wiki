@@ -313,7 +313,7 @@ The protocol semantics are descrbed by responses in the API document. Responses 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|API design|Ciprian Florea|6 hours| 
 |||| 
 |||| 
 |||| 
