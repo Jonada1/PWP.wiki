@@ -169,13 +169,32 @@ ___
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |all patients|X||||| 
 |patient item|X|X||X|X|  
-|tests by patients|X|||||  
+|tests by patient|X|||||  
 |patient test item|X|X||X|X|  
 |all tests|X||||| 
 |test|X|||X|X|  
 
 :pencil2: *Do not forget to include the sequence diagram*
 
+All Patients
+
+![SD - All Patients](https://github.com/Jonada1/PWP/blob/master/SequenceDiagramPatients.png)
+
+Patient Item
+
+![SD - Patient](https://github.com/Jonada1/PWP/blob/master/SequenceDiagramPatient.png)
+
+Tests by patient
+
+![SD - Tests of patient](https://github.com/Jonada1/PWP/blob/master/SD-PatientTests.png)
+
+Patient Test Item
+
+![Patient Test Item](https://github.com/Jonada1/PWP/blob/master/SD-PatientTest.png)
+
+All tests 
+
+![All tests](https://github.com/Jonada1/PWP/blob/master/SD-AllTests.png)
 
 ## API design
 
