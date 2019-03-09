@@ -167,7 +167,7 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|all patients|X|||X|| 
+|all patients|X||||| 
 |patient item|X|X||X|X|  
 |tests by patients|X|X||X|X|  
 |all tests|X|||X|| 
