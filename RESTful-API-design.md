@@ -170,7 +170,7 @@ ___
 |all patients|X||||| 
 |patient item|X|X||X|X|  
 |tests by patients|X|X||X|X|  
-|all tests|X|||X|| 
+|all tests|X||||| 
 |test|X|||X|X|  
 
 :pencil2: *Do not forget to include the sequence diagram*
