@@ -118,7 +118,7 @@ A database that has three models: AppUser, LimpingTest, TestAnalysis. The AppUse
 |Id|guid|16 byte binary SQL Server data type|Id of app user who undergoes a limping test||Primary key| 
 |UserName|string|Sequence of Unicode characters|Username of app user who undergoes a limping test|Not nullable, unique|| 
 |Email|string|Sequence of Unicode characters|Email of app user who undergoes a limping test||| 
-|PhoneNumber|string|Sequence of Unicode characters|Phone number of app user who undergoes a limping test||| 
+ 
 
 **LimpingTest**
 
