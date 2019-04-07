@@ -74,7 +74,8 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+![](https://github.com/Jonada1/PWP/blob/master/ResourcesTable.png)
 
 
 
@@ -200,8 +201,8 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|API implementation|Jonada Ferracaku|25 h| 
+|API testing|Jonada Ferracaku|15 h| 
 |||| 
 |||| 
 |||| 
