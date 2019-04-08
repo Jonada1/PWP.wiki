@@ -203,6 +203,6 @@ In this section you can get a maximum of <strong>14</strong> points:
 |:------: |:----------:|:----------------:|
 |API implementation|Jonada Ferracaku|25 h| 
 |API testing|Jonada Ferracaku|15 h| 
-|||| 
-|||| 
+|RESTful API implementation|Ciprian Florea|6 h| 
+|RESTful API implementation|Parsa Sharmila|8 h| 
 |||| 
