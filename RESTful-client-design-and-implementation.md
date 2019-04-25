@@ -267,6 +267,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+https://github.com/flciprian/zeta-ucf
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
