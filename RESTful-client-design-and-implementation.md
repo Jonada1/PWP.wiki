@@ -271,6 +271,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 https://github.com/flciprian/zeta-ucf
 
 ![](https://github.com/Jonada1/PWP/blob/master/userclient.PNG)
+![](https://github.com/Jonada1/PWP/blob/master/userclient2.PNG)
+![](https://github.com/Jonada1/PWP/blob/master/userclient3.PNG)
+![](https://github.com/Jonada1/PWP/blob/master/userclient4.PNG)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
