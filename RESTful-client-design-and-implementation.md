@@ -273,7 +273,7 @@ https://github.com/flciprian/zeta-ucf
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Client implementation|Ciprian Florea|16 hours| 
 |||| 
 |||| 
 |||| 
