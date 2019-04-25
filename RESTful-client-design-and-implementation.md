@@ -270,7 +270,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 https://github.com/flciprian/zeta-ucf
 
-![a](user client.PNG)
+![](https://github.com/Jonada1/PWP/blob/master/user client.PNG)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
