@@ -115,7 +115,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 :pencil2: The limping application is a sensor based mobile application collaborated with the RESTful API which we implemented, for testing limping activity of patients and medical personnels can check the history of a patient, create limping tests etc. The application uses functionalities of the API for getting limping test for patients, getting limping test by id, creating, editing and deleteing patient limping tests. The test history of a limping patient can be tracked using this application. 
-# ![](https://github.com/Jonada1/PWP/blob/master/userdiagram.png)
+# ![](https://github.com/Jonada1/PWP/blob/master/userdiagram1.png)
 
 
 ## Client design
