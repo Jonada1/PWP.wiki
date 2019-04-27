@@ -278,8 +278,8 @@ https://github.com/flciprian/zeta-ucf
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|Client application description|Parsa Sharmila|5 hours| 
+|Client design|Parsa Sharmila|5 hours| 
 |Client implementation|Ciprian Florea|16 hours| 
-|||| 
-|||| 
 |||| 
 |||| 
