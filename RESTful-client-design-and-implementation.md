@@ -190,7 +190,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2: # ![](https://github.com/Jonada1/PWP/blob/master/UIflow.png)
 
 ## Client implementation
 
