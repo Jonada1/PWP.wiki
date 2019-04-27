@@ -153,7 +153,7 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: # ![](https://github.com/Jonada1/PWP/blob/master/UI.png)
+:pencil2: # ![](https://github.com/Jonada1/PWP/blob/master/UI1.png)
 
 ### Screen workflow
 
