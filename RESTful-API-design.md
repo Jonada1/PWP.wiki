@@ -266,7 +266,7 @@ You can get a maximum of 13.5 points in this section:
 
 
 
-:pencil2: <strong>pwp7.docs.apiary.io </strong>
+:pencil2: <strong>https://app.swaggerhub.com/apis/P6839/LimpingPatients/v2 </strong>
 
 
 
