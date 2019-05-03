@@ -119,6 +119,9 @@ You can get a maximum of 2.5 points after completing this section.
 |:-------------------: |:------------:|:--------------------:|
 |all patients| /api/patients/ | shows all patients' data |
 |patient item|/api/patients/{patientid}/|shows specific patient's data|
+|create patient|/api/patients|creates a new patient|
+|edit patient|/api/patients/{patientid}/|edits specific patient's data|
+|delete patient|/api/patients/{patientid}/|delete specific patient's data|
 |tests by patients| /api/tests/{patientid}/ | shows test of specific patient|
 |all tests| /api/tests/	| shows all test data|
 |test| /api/tests/(testid}/ | shows different types of tests|
