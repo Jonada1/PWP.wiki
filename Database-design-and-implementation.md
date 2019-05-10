@@ -141,7 +141,7 @@ A database that has three models: AppUser, LimpingTest, TestAnalysis. The AppUse
 |LimpingSeverity|enum|Predefined permitted values|Limping severity of limping test after analysis|Not nullable|| 
 |LimpingTestId|guid|Real numbers, Range -2,147,483,648 to 2,147,483,647|Id of limping test associated to test analysis|Not nullable|Foreign key LimpingTest.Id|
 
-:pencil2: ![ER Diagram](https://github.com/Jonada1/PWP/blob/master/ER%20Diagram.png)
+:pencil2: ![ER Diagram](https://github.com/Jonada1/PWP/blob/master/ERDiagram.png)
 
 
 ## Database implementation
