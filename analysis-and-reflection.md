@@ -115,7 +115,11 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: During the project we have learnt -
+1. How to design and implement database for Web API.
+2. How to design and implement RESTful API by focusing on the REST principles - Addressability, Uniform interface, Connectedness, Statlessness.
+3. How to design and implement a client that uses the RESTful API designed and implemented by us. 
+4. How to improve the work based on meeting feedbacks within deadlines.
 
 
 
