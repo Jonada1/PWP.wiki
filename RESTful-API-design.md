@@ -117,6 +117,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
+|root| /api/root/ | starting point for the api |
 |all patients| /api/patients/ | shows all patients' data |
 |patient item|/api/patients/{patientid}/|shows specific patient's data|
 |create patient|/api/patients|creates a new patient|
