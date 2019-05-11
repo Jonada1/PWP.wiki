@@ -77,9 +77,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: Restful API can be further improved by adding more features and functionalities, also keeping in mind different test cases for the end user.
-For example some functionalities that can raise the value of the API are: 
-1- Having different test types
-2- Analyzing the test in different ways
+For example some functionalities that can raise the value of the API are:
+1. Having different test types
+2. Analyzing the test in different ways
 
 The client can be improved ... 
 
@@ -125,9 +125,9 @@ Discuss in this section the things that you would have done differently if you s
 2. How to design and implement RESTful API by focusing on the REST principles - Addressability, Uniform interface, Connectedness, Statlessness.
 3. How to design and implement a client that uses the RESTful API designed and implemented by us. 
 4. How to improve the work based on meeting feedbacks within deadlines.
-5- Implementing hypermedia and using it to navigate throughout the application
-6- Implementing Swagger as a way to write, visualize and interact with the API 
-7- How to improve programming skills using C#
+5. Implementing hypermedia and using it to navigate throughout the application
+6. Implementing Swagger as a way to write, visualize and interact with the API
+7. How to improve programming skills using C#
 
 
 ## Comments about the project
