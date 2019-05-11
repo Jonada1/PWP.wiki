@@ -172,11 +172,12 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |all patients|X||||| 
-|patient item|X|X||X|X|  
-|tests by patient|X|||||  
-|patient test item|X|X||X|X|  
+|patient item|X||X|X|X|  
 |all tests|X||||| 
-|test|X|||X|X|  
+|tests by patient|X|||||  
+|patient test item|X||X|X|X|  
+|patient test analysis|X|X||||
+ 
 
 :pencil2: *Do not forget to include the sequence diagram*
 
