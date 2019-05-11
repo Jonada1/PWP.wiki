@@ -76,7 +76,12 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Restful API can be further improved by adding more features and functionalities, also keeping in mind different test cases for the end user.
+For example some functionalities that can raise the value of the API are: 
+1- Having different test types
+2- Analyzing the test in different ways
+
+The client can be improved ... 
 
 
 
@@ -120,7 +125,9 @@ Discuss in this section the things that you would have done differently if you s
 2. How to design and implement RESTful API by focusing on the REST principles - Addressability, Uniform interface, Connectedness, Statlessness.
 3. How to design and implement a client that uses the RESTful API designed and implemented by us. 
 4. How to improve the work based on meeting feedbacks within deadlines.
-
+5- Implementing hypermedia and using it to navigate throughout the application
+6- Implementing Swagger as a way to write, visualize and interact with the API 
+7- How to improve programming skills using C#
 
 
 ## Comments about the project
@@ -158,7 +165,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The main difficulties while doing the project work was to implement hypermedia and trying to find a way to automate the API documentation into Swagger.
+There were a lot of choices of what kind of hypermedia we'd use, but we ended up with Halcyon which is the Hal implementation in .NET.
+On the other side as a API design UI we used, Swagger because it was easier to implement in .Net, and you can also execute Api calls from the documentation
+We encountered some difficulties getting the server side up and running in in different laptops, that's why we ended up with a dockerized version of the project so the need to install the right versions of .Net in every machine in eliminated. 
+Docker simplifies significantly the need to install dependencies, makes development easier since it is faster to set up, allows deployment in different environments, and it fits well for the future work where the application scalability needs to be increased. 
 
 
 
