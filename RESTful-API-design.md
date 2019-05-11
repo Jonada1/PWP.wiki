@@ -118,14 +118,11 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |root| /api/root/ | starting point for the api |
-|all patients| /api/patients/ | shows all patients' data |
+|all patients| /api/users/ | shows all users' data |
 |patient item|/api/patients/{patientid}/|shows specific patient's data|
-|create patient|/api/patients|creates a new patient|
-|edit patient|/api/patients/{patientid}/|edits specific patient's data|
-|delete patient|/api/patients/{patientid}/|delete specific patient's data|
-|tests by patients| /api/tests/{patientid}/ | shows test of specific patient|
-|all tests| /api/tests/	| shows all test data|
-|test| /api/tests/(testid}/ | shows different types of tests|
+|all tests| /api/limpingtests/	| shows all tests data|
+|test by patient| /api/limpingtests/{userId}/ | shows tests of specific patient|
+|analysis| /api/analysis/(analysisId}/ | shows a single analysis|
 
 
 :pencil2: *Draw here your state machine diagram*
