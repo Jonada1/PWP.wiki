@@ -248,7 +248,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Lesson Learnt|Parsa Sharmila|0.5 h| 
-|||| 
+|Analysis and reflaction|Jonada Ferracaku|1 h| 
 |||| 
 |||| 
 |||| 
