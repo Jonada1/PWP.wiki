@@ -1,9 +1,9 @@
 |**Programmable Web Project** <br/>   *Spring 2019*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
+|**Limping Patient Data** |    |                       
+|Jonada Ferracaku|         |                 
+|Ciprian Florea|         |                
+|Parsa Sharmila|         |                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
