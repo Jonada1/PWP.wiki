@@ -75,7 +75,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: 
-![](https://github.com/Jonada1/PWP/blob/master/ResourcesTable.png)
+![](https://github.com/Jonada1/PWP/blob/master/implemented-resources.png)
 
 
 
