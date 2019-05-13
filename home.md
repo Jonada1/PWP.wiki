@@ -4,6 +4,5 @@
 |**Limping Patient Data** |    |                       
 |Jonada Ferracaku|         |                 
 |Ciprian Florea|         |                
-|Parsa Sharmila|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+|Parsa Sharmila|         |                               
+|Evaluation mode |6 Deadlines|                   
