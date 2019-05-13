@@ -339,5 +339,5 @@ The protocol semantics are descrbed by responses in the API document. Responses 
 |API design|Ciprian Florea|6 hours| 
 |Restful API Design|Parsa Sharmila|3 hours| 
 |User Interface|Parsa Sharmila|2 hours| 
-|||| 
+|Api Deign|Jonada Ferracaku|6 hours| 
 |||| 
