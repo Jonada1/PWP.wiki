@@ -127,6 +127,7 @@ Discuss in this section the things that you would have done differently if you s
 4. How to improve the work based on meeting feedbacks within deadlines.
 5. Implementing hypermedia and using it to navigate throughout the application
 6. Implementing Swagger as a way to write, visualize and interact with the API
+6. How to implement unit test and code coverage 
 7. How to improve programming skills using C#
 
 
